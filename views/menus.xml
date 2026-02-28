@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem
+        id="menu_attendance_root"
+        name="Attendance Import"
+        parent="accountant.menu_accounting"
+        action="action_attendance_import_batch"
+        sequence="90"/>
+
+    <menuitem
+        id="menu_attendance_import_batch"
+        name="Imports"
+        parent="menu_attendance_root"
+        action="action_attendance_import_batch"
+        sequence="10"/>
+
+    <menuitem
+        id="menu_attendance_locations"
+        name="Locations"
+        parent="menu_attendance_root"
+        action="action_attendance_location"
+        sequence="20"/>
+</odoo>

@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_attendance_location_user,attendance.location.user,model_attendance_location,base.group_user,1,1,1,1
+access_attendance_import_batch_user,attendance.import.batch.user,model_attendance_import_batch,base.group_user,1,1,1,1
+access_attendance_import_line_user,attendance.import.line.user,model_attendance_import_line,base.group_user,1,1,1,1
+access_attendance_import_day_user,attendance.import.day.user,model_attendance_import_day,base.group_user,1,1,1,1

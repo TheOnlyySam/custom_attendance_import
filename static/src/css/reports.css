@@ -1,0 +1,263 @@
+.attendance-report-page {
+    direction: rtl;
+    font-family: "Tajawal", "DejaVu Sans", sans-serif !important;
+    color: #000;
+}
+
+.attendance-report-page * {
+    font-family: "Tajawal", "DejaVu Sans", sans-serif !important;
+    box-sizing: border-box;
+}
+
+.attendance-report-frame {
+    border: 3px solid #0b118a;
+    min-height: 270mm;
+    padding: 12mm;
+    position: relative;
+}
+
+.attendance-report-inner-frame {
+    position: absolute;
+    inset: 4mm;
+    border: 1px solid #111;
+}
+
+.attendance-report-content {
+    position: relative;
+    z-index: 1;
+}
+
+.attendance-corner {
+    width: 14px;
+    height: 14px;
+    position: absolute;
+    border-color: #000;
+    z-index: 2;
+}
+
+.attendance-corner.corner-tl {
+    top: -4px;
+    left: -4px;
+    border-top: 2px solid #000;
+    border-left: 2px solid #000;
+}
+
+.attendance-corner.corner-tr {
+    top: -4px;
+    right: -4px;
+    border-top: 2px solid #000;
+    border-right: 2px solid #000;
+}
+
+.attendance-corner.corner-bl {
+    bottom: -4px;
+    left: -4px;
+    border-bottom: 2px solid #000;
+    border-left: 2px solid #000;
+}
+
+.attendance-corner.corner-br {
+    bottom: -4px;
+    right: -4px;
+    border-bottom: 2px solid #000;
+    border-right: 2px solid #000;
+}
+
+.attendance-report-header {
+    min-height: 28mm;
+    position: relative;
+}
+
+.performance-header {
+    min-height: 12mm;
+}
+
+.attendance-logo-box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    text-align: left;
+}
+
+.attendance-logo-mark {
+    font-size: 16pt;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #aeb2b7;
+}
+
+.attendance-logo-sub {
+    font-size: 5.5pt;
+    color: #d39d63;
+    font-weight: 700;
+}
+
+.attendance-title {
+    text-align: center;
+    font-weight: 700;
+    color: #000;
+}
+
+.salary-title {
+    font-size: 18pt;
+    margin-top: 14mm;
+    margin-bottom: 14mm;
+}
+
+.performance-title {
+    text-align: center;
+    font-size: 13pt;
+    font-weight: 700;
+    line-height: 1.9;
+    margin: 2mm 12mm 12mm 12mm;
+}
+
+.blue {
+    color: #006cc7;
+}
+
+.attendance-meta-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12pt;
+    margin-bottom: 12mm;
+}
+
+.performance-meta-table {
+    margin-top: 8mm;
+    margin-bottom: 12mm;
+}
+
+.attendance-meta-table td {
+    padding: 2.5px 0;
+    vertical-align: top;
+}
+
+.attendance-meta-table .label {
+    width: 44%;
+    font-weight: 700;
+}
+
+.attendance-meta-table .value {
+    width: 56%;
+    font-weight: 600;
+}
+
+.attendance-pay-table {
+    width: 82%;
+    margin: 0 auto 8mm auto;
+    border-collapse: collapse;
+    font-size: 11pt;
+}
+
+.attendance-pay-table td {
+    border: 1px solid #000;
+    padding: 6px 8px;
+    font-weight: 700;
+}
+
+.attendance-pay-table .idx {
+    width: 8%;
+    text-align: center;
+}
+
+.attendance-pay-table .desc {
+    width: 42%;
+}
+
+.attendance-pay-table .note {
+    width: 50%;
+}
+
+.attendance-pay-table .total-row td {
+    background: #aebedd;
+}
+
+.attendance-pay-table .total-label {
+    text-align: center;
+}
+
+.attendance-pay-table .total-value {
+    text-align: center;
+}
+
+.attendance-center-text {
+    text-align: center;
+}
+
+.emphasized {
+    font-size: 12pt;
+    font-weight: 700;
+}
+
+.attendance-spacing-bottom {
+    margin-bottom: 10mm;
+}
+
+.performance-money-line {
+    margin-top: 8mm;
+    margin-bottom: 5mm;
+}
+
+.performance-explainer {
+    font-size: 11pt;
+    font-weight: 700;
+    line-height: 1.8;
+    margin-bottom: 14mm;
+}
+
+.attendance-signature-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10mm;
+    font-size: 12pt;
+}
+
+.performance-signature-table {
+    margin-top: 18mm;
+}
+
+.attendance-signature-table .sig-col {
+    width: 50%;
+    vertical-align: top;
+    padding: 4mm;
+}
+
+.section-title {
+    font-weight: 700;
+    margin-bottom: 6mm;
+}
+
+.sig-line {
+    margin-bottom: 10mm;
+    font-weight: 700;
+}
+
+.sig-approval {
+    margin-top: 25mm;
+    font-weight: 700;
+}
+
+.thumbprint-oval {
+    width: 48mm;
+    height: 58mm;
+    border: 1px solid #000;
+    border-radius: 50%;
+    margin-top: 8mm;
+    margin-right: 8mm;
+}
+
+.performance-thumbprint {
+    margin-top: 10mm;
+}
+
+.footer-sign {
+    text-align: right;
+    margin-top: 16mm;
+    font-size: 12pt;
+    font-weight: 700;
+}
+
+.footer-sign-second {
+    margin-top: 18mm;
+}

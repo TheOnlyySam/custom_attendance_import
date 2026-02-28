@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_attendance_import_batch_tree" model="ir.ui.view">
+        <field name="name">attendance.import.batch.tree</field>
+        <field name="model">attendance.import.batch</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="location_id"/>
+                <field name="currency_id" optional="hide"/>
+                <field name="casual_rate" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                <field name="overtime_extra" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                <field name="employee_count"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_attendance_import_batch_form" model="ir.ui.view">
+        <field name="name">attendance.import.batch.form</field>
+        <field name="model">attendance.import.batch</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_import_excel" string="Import Excel" type="object" class="btn-primary"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="report_year"/>
+                            <field name="location_id"/>
+                            <field name="currency_id"/>
+                            <field name="casual_rate" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                            <field name="overtime_extra" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                        </group>
+                        <group>
+                            <field name="filename"/>
+                            <field name="file" filename="filename"/>
+                        </group>
+                    </group>
+
+                    <notebook>
+                        <page string="Employees">
+                            <field name="line_ids">
+                                <list>
+                                    <field name="currency_id" column_invisible="1"/>
+                                    <field name="coy_number"/>
+                                    <field name="employee_name"/>
+                                    <field name="net_pay" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                                    <field name="note"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_attendance_import_line_form" model="ir.ui.view">
+        <field name="name">attendance.import.line.form</field>
+        <field name="model">attendance.import.line</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_print_salary_receipt" string="Print Salary Receipt" type="object" class="btn-primary"/>
+                    <button name="action_print_performance_receipt" string="Print Performance Receipt" type="object"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="batch_id"/>
+                            <field name="currency_id" readonly="1"/>
+                            <field name="coy_number"/>
+                            <field name="employee_name"/>
+                            <field name="total_pay" readonly="1" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                            <field name="note"/>
+                        </group>
+                        <group string="Deductions">
+                            <field name="social_security_rate"/>
+                            <field name="social_security_amount" readonly="1" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                            <field name="tax_rate"/>
+                            <field name="tax_amount" readonly="1" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                            <field name="advance_deduction" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                            <field name="loan_deduction" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                            <field name="other_deduction" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                            <field name="other_deduction_note"/>
+                            <field name="total_deductions" readonly="1" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                            <field name="net_pay" readonly="1" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                        </group>
+                    </group>
+                    <field name="day_line_ids">
+                        <list editable="bottom">
+                            <field name="currency_id" column_invisible="1"/>
+                            <field name="work_date"/>
+                            <field name="code"/>
+                            <field name="amount" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_attendance_import_batch" model="ir.actions.act_window">
+        <field name="name">Attendance Imports</field>
+        <field name="res_model">attendance.import.batch</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>
